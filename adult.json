@@ -280,14 +280,6 @@
     "priority": 1
   },
   {
-    "id": "souav",
-    "name": "🔞搜AV资源",
-    "baseUrl": "https://api.souavzyw.net/api.php/provide/vod",
-    "group": "premium",
-    "enabled": true,
-    "priority": 1
-  },
-  {
     "id": "iqiyi",
     "name": "🎬爱奇艺资源",
     "baseUrl": "https://iqiyizyapi.com/api.php/provide/vod",
@@ -376,6 +368,14 @@
     "priority": 5
   },
   {
+    "id": "hsck",
+    "name": "🔞黄色仓库",
+    "baseUrl": "https://hsckzy888.com/api.php/provide/vod/",
+    "group": "premium",
+    "enabled": true,
+    "priority": 5
+  },
+  {
     "id": "pgxdy",
     "name": "🔞黄AVZY",
     "baseUrl": "https://www.pgxdy.com/api/json.php",
@@ -392,9 +392,9 @@
     "priority": 5
   },
   {
-    "id": "hsck",
-    "name": "🔞黄色仓库",
-    "baseUrl": "https://hsckzy888.com/api.php/provide/vod/",
+    "id": "souav",
+    "name": "🔞搜AV资源",
+    "baseUrl": "https://api.souavzyw.net/api.php/provide/vod",
     "group": "premium",
     "enabled": false,
     "priority": 101,
@@ -406,7 +406,7 @@
     "baseUrl": "https://Naixxzy.com/api.php/provide/vod",
     "group": "premium",
     "enabled": false,
-    "priority": 128,
+    "priority": 129,
     "_comment": "接口解析错误"
   },
   {
