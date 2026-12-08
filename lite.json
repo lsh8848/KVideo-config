@@ -128,14 +128,6 @@
     "priority": 1
   },
   {
-    "id": "hhzy",
-    "name": "🎬豪华资源",
-    "baseUrl": "https://hhzyapi.com/api.php/provide/vod",
-    "group": "normal",
-    "enabled": true,
-    "priority": 1
-  },
-  {
     "id": "ffzy",
     "name": "🎬非凡资源",
     "baseUrl": "http://ffzy5.tv/api.php/provide/vod",
